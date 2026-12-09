@@ -1,0 +1,1 @@
+# Penyetaraan-Bilangan-Oksidasi1
